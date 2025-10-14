@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Paleta Clean Windows -->
+    <color name="windows_bg">#FFF3F3F3</color>
+    <color name="windows_display_bg">#FF000000</color>
+    <color name="windows_display_text">#FFFFFFFF</color>
+    
+    <!-- Botões numéricos -->
+    <color name="windows_number">#FFE1E1E1</color>
+    <color name="windows_number_pressed">#FFD0D0D0</color>
+    <color name="windows_number_border">#FFB0B0B0</color>
+    
+    <!-- Botões de operação -->
+    <color name="windows_operator">#FF0078D4</color>
+    <color name="windows_operator_pressed">#FF106EBE</color>
+    <color name="windows_operator_border">#FF005A9E</color>
+    
+    <!-- Botões especiais -->
+    <color name="windows_special">#FFC4C4C4</color>
+    <color name="windows_special_pressed">#FFB0B0B0</color>
+    <color name="windows_special_border">#FF999999</color>
+    
+    <!-- Botões científicos -->
+    <color name="windows_scientific">#FFE1E1E1</color>
+    <color name="windows_scientific_pressed">#FFD0D0D0</color>
+    <color name="windows_scientific_border">#FFB0B0B0</color>
+    
+    <!-- Cores de texto -->
+    <color name="windows_text_primary">#FF000000</color>
+    <color name="windows_text_secondary">#FF666666</color>
+    <color name="windows_text_white">#FFFFFFFF</color>
+    
+    <!-- Cores de borda -->
+    <color name="windows_border">#FFB0B0B0</color>
+    <color name="windows_border_dark">#FF808080</color>
+</resources>

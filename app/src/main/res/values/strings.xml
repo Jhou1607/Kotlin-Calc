@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">NeoCalc</string>
+    <string name="calculator_title">Calculadora Neobrutalism</string>
+    <string name="error_division_by_zero">Divisão por zero não é permitida</string>
+    <string name="error_invalid_input">Entrada inválida</string>
+    <string name="error_calculation">Erro no cálculo</string>
+    <string name="error_scientific_function">Erro na função científica</string>
+    <string name="factorial_error">Fatorial apenas para inteiros não negativos</string>
+</resources>
